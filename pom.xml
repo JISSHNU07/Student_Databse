@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
-	<artifactId>studentdatabase</artifactId>
+	<artifactId>student-database-management</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>studentdatabase</name>
-	<description>Demo project for Spring Boot</description>
+	<name>Student Database Management</name>
+	<description>Spring Boot REST API for managing student records with MySQL.</description>
 	<url/>
 	<licenses>
 		<license/>
@@ -41,18 +41,13 @@
         <dependency>
             <groupId>com.mysql</groupId>
             <artifactId>mysql-connector-j</artifactId>
-            <version>8.1.0</version> <!-- you can choose a recent stable version -->
+            <scope>runtime</scope>
         </dependency>
         <dependency>
             <groupId>org.springdoc</groupId>
             <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-            <version>2.5.0</version> <!-- Use the latest stable version available -->
+            <version>2.5.0</version>
         </dependency>
-        <dependency>
-			<groupId>com.microsoft.sqlserver</groupId>
-			<artifactId>mssql-jdbc</artifactId>
-			<scope>runtime</scope>
-		</dependency>
 		<dependency>
 			<groupId>org.projectlombok</groupId>
 			<artifactId>lombok</artifactId>

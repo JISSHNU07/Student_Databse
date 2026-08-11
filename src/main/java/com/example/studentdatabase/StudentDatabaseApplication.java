@@ -1,3 +1,4 @@
+// Main Spring Boot entry point for the Student Database Management application.
 package com.example.studentdatabase;
 
 import org.springframework.boot.SpringApplication;

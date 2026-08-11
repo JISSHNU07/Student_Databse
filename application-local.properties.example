@@ -1,0 +1,6 @@
+# Optional local configuration example.
+# Copy the values into environment variables instead of committing passwords.
+# DB_URL=jdbc:mysql://localhost:3306/student_db
+# DB_USERNAME=root
+# DB_PASSWORD=YOUR_MYSQL_PASSWORD
+# SERVER_PORT=8080
